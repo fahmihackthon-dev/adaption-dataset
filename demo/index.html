@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TutorMelayu — Dataset Asisten Belajar Bahasa Melayu Riau &amp; Indonesia</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>TutorMelayu</h1>
+  <p class="tagline">Dataset instruction-tuning untuk asisten belajar pelajar Riau — Bahasa Indonesia &amp; Bahasa Melayu Riau.</p>
+  <p class="meta">Adaption Dataset Challenge 2026 · Hackyard × Adaption Labs · Solo — Fahmi Harun</p>
+</header>
+
+<nav class="tabs">
+  <button data-tab="evaluate" class="active">Before / After</button>
+  <button data-tab="browse">Jelajahi Dataset</button>
+  <button data-tab="chat">Coba Asisten</button>
+  <button data-tab="compare">Contoh Perbaikan</button>
+</nav>
+
+<section id="tab-evaluate" class="tab active">
+  <h2>Evaluasi: sebelum vs sesudah perbaikan</h2>
+  <p>Metrik dihitung oleh <code>evaluate.py</code> dari file dataset — bukan angka karangan. Perbaikan mengikuti metode Adaptive Data: deduplikasi, standardisasi format, penyeimbangan topik, dan perluasan jawaban.</p>
+  <div id="metrics" class="metrics">Memuat metrik…</div>
+  <p class="note">Dataset asli: 60 contoh. Dataset perbaikan: 67 contoh (5 duplikat dibersihkan, 12 contoh baru mengisi celah topik).</p>
+</section>
+
+<section id="tab-browse" class="tab">
+  <h2>Jelajahi dataset perbaikan (67 contoh)</h2>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Cari instruksi, mis. pecahan, fotosintesis, pantun…">
+    <select id="topicFilter">
+      <option value="">Semua topik</option>
+      <option value="matematika">Matematika</option>
+      <option value="ipa">IPA / Fisika</option>
+      <option value="bahasa-indonesia">Bahasa Indonesia</option>
+      <option value="melayu-riau">Melayu Riau</option>
+      <option value="pemrograman">Pemrograman</option>
+      <option value="sejarah">Sejarah</option>
+    </select>
+    <select id="langFilter">
+      <option value="">Semua bahasa</option>
+      <option value="id">Bahasa Indonesia</option>
+      <option value="melayu-riau">Melayu Riau</option>
+    </select>
+  </div>
+  <p id="count"></p>
+  <div id="cards" class="cards">Memuat dataset…</div>
+</section>
+
+<section id="tab-chat" class="tab">
+  <h2>Coba asisten (pencarian dari dataset)</h2>
+  <p>Demo ini menjawab dengan mengambil contoh paling relevan dari dataset perbaikan (pencocokan kata kunci). Ini menunjukkan <em>isi</em> dataset, bukan model yang sudah dilatih.</p>
+  <div class="chat">
+    <div id="chatLog" class="chat-log">
+      <div class="msg bot">Halo! Den TutorMelayu. Tanyo lah — contoh: “apa itu pecahan?”, “jelaskan fotosintesis”, atau “apo arti den?”.</div>
+    </div>
+    <div class="chat-input">
+      <input id="chatText" type="text" placeholder="Tulis pertanyaanmu…" autocomplete="off">
+      <button id="chatSend">Kirim</button>
+    </div>
+    <div class="chips">
+      <button data-q="Jelaskan apa itu pecahan dengan contoh.">Apa itu pecahan?</button>
+      <button data-q="Jelaskan proses fotosintesis.">Fotosintesis?</button>
+      <button data-q="Apa arti kata 'den' dalam Bahasa Melayu Riau?">Arti “den”?</button>
+      <button data-q="Tuliskan kode Python untuk mencetak 'Halo Dunia'.">Kode Python Halo Dunia</button>
+    </div>
+  </div>
+</section>
+
+<section id="tab-compare" class="tab">
+  <h2>Contoh perbaikan: dari jawaban mentah ke jawaban siap latih</h2>
+  <div class="compare">
+    <div class="col before">
+      <h3>Sebelum (dataset asli)</h3>
+      <p class="q">“Apa arti pantun Melayu 'anak ikan dimakan ikan'?”</p>
+      <p class="a">“Lihat buku.”</p>
+      <p class="flaw">Jawaban 2 kata, tidak menjawab, tanpa format standar.</p>
+    </div>
+    <div class="col after">
+      <h3>Sesudah (dataset perbaikan)</h3>
+      <p class="q">“Apa arti pantun Melayu 'anak ikan dimakan ikan'?”</p>
+      <p class="a">“Jawaban asli ini terlalu pendek dan tidak membantu: pantun ini bermakna orang lemah sering menjadi korban orang yang lebih kuat.”</p>
+      <p class="flaw">Jawaban lengkap 19 kata, berformat system + instruction + output, berlabel kategori &amp; tingkat kesulitan.</p>
+    </div>
+  </div>
+  <p class="note">Perbaikan penuh mengikuti metode yang sama untuk semua 67 contoh — lihat <code>EVALUATION.md</code> untuk metrik lengkapnya.</p>
+</section>
+
+<footer>
+  <p>Dataset asli karya Fahmi Harun (CC-BY-4.0) · Kode demo MIT · <a href="../README.md">README</a> · <a href="../EVALUATION.md">EVALUATION.md</a> · <a href="../data/original_dataset.jsonl">original_dataset.jsonl</a> · <a href="../data/improved_dataset.jsonl">improved_dataset.jsonl</a></p>
+  <p>Catatan: dataset perbaikan ini disiapkan dengan metodologi Adaptive Data (deduplikasi, standardisasi, penyeimbangan, perluasan). Untuk memenuhi syarat hadiah, dataset harus dijalankan melalui platform Adaption (Invent a Dataset / Adaptive Data) setelah akun dibuat — lihat README.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

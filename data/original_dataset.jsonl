@@ -1,0 +1,60 @@
+{"instruction": "Jelaskan apa itu pecahan dengan contoh.", "input": "", "output": "Pecahan adalah bagian dari keseluruhan, contohnya 1/2.", "category": "matematika", "language": "id"}
+{"instruction": "Bagaimana cara menghitung 25% dari 200?", "input": "", "output": "25% dari 200 adalah 50.", "category": "matematika", "language": "id"}
+{"instruction": "Apa rumus luas segitiga?", "input": "", "output": "Luas segitiga = 1/2 x alas x tinggi.", "category": "matematika", "language": "id"}
+{"instruction": "Selesaikan persamaan x + 7 = 15.", "input": "", "output": "x = 8.", "category": "matematika", "language": "id"}
+{"instruction": "Jelaskan teorema Pythagoras.", "input": "", "output": "a kuadrat + b kuadrat = c kuadrat.", "category": "matematika", "language": "id"}
+{"instruction": "Berapa hasil 12 x 8?", "input": "", "output": "96.", "category": "matematika", "language": "id"}
+{"instruction": "Apa itu bilangan prima? Beri 3 contoh.", "input": "", "output": "Bilangan prima hanya habis dibagi 1 dan dirinya sendiri, contoh 2, 3, 5.", "category": "matematika", "language": "id"}
+{"instruction": "Ubah 0,75 menjadi pecahan biasa.", "input": "", "output": "0,75 = 3/4.", "category": "matematika", "language": "id"}
+{"instruction": "Jelaskan apa itu pecahan dengan contoh.", "input": "", "output": "pecahan itu bagian dari satu utuh, misalnya setengah pizza.", "category": "matematika", "language": "id"}
+{"instruction": "Hitung keliling lingkaran berjari-jari 7 cm.", "input": "", "output": "Keliling = 2 x pi x r = 44 cm.", "category": "matematika", "language": "id"}
+{"instruction": "Jelaskan proses fotosintesis.", "input": "", "output": "Fotosintesis adalah proses tumbuhan membuat makanan dengan bantuan cahaya matahari.", "category": "ipa", "language": "id"}
+{"instruction": "Sebutkan hukum Newton pertama.", "input": "", "output": "Benda diam tetap diam, benda bergerak tetap bergerak lurus beraturan jika tidak ada gaya.", "category": "ipa", "language": "id"}
+{"instruction": "Mengapa langit terlihat biru?", "input": "", "output": "Karena cahaya matahari dihamburkan oleh atmosfer.", "category": "ipa", "language": "id"}
+{"instruction": "Apa perbedaan konduktor dan isolator?", "input": "", "output": "Konduktor menghantarkan listrik, isolator tidak.", "category": "ipa", "language": "id"}
+{"instruction": "Jelaskan proses fotosintesis.", "input": "", "output": "tumbuhan mengubah cahaya matahari jadi energi.", "category": "ipa", "language": "id"}
+{"instruction": "Apa fungsi jantung dalam tubuh manusia?", "input": "", "output": "Jantung memompa darah ke seluruh tubuh.", "category": "ipa", "language": "id"}
+{"instruction": "Mengapa kita melihat kilat sebelum mendengar guntur?", "input": "", "output": "Karena cahaya lebih cepat daripada bunyi.", "category": "ipa", "language": "id"}
+{"instruction": "Sebutkan tiga bagian utama sel tumbuhan.", "input": "", "output": "Dinding sel, kloroplas, dan vakuola besar.", "category": "ipa", "language": "id"}
+{"instruction": "Apa itu gaya gravitasi?", "input": "", "output": "Gaya tarik antara dua benda bermassa.", "category": "ipa", "language": "id"}
+{"instruction": "Jelaskan daur air secara singkat.", "input": "", "output": "Air menguap, mengembun, lalu turun sebagai hujan.", "category": "ipa", "language": "id"}
+{"instruction": "Apa perbedaan kata baku dan tidak baku?", "input": "", "output": "Kata baku sesuai KBBI, kata tidak baku tidak sesuai.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Buatkan satu contoh pantun nasihat.", "input": "", "output": "Pergi ke pasar membeli kelapa, jangan lupa membawa serta; rajin belajar sejak muda, ilmu berguna sepanjang masa.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Jelaskan fungsi tanda koma.", "input": "", "output": "Koma memisahkan bagian kalimat.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Apa itu kalimat aktif dan pasif? Beri contoh.", "input": "", "output": "Aktif: Ali membaca buku. Pasif: Buku dibaca Ali.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Sebutkan 3 imbuhan beserta contoh katanya.", "input": "", "output": "me-: membaca, ber-: berlari, -kan: bukakan.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Apa itu sinonim? Beri contoh.", "input": "", "output": "Sinonim adalah kata yang maknanya mirip, contoh besar = raksasa.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Tuliskan paragraf singkat tentang gotong royong.", "input": "", "output": "Gotong royong adalah kerja sama warga untuk kepentingan bersama.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Jelaskan perbedaan 'di' sebagai kata depan dan awalan.", "input": "", "output": "'di' dipisah bila kata depan tempat, dirangkai bila awalan pasif.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Apa itu majas personifikasi?", "input": "", "output": "Majas yang membuat benda mati seolah hidup.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Buatkan satu contoh pantun nasihat.", "input": "", "output": "Beli beras di pasar pagi, jangan lupa menawar harga; belajar giat setiap hari, masa depan cerah menanti kita.", "category": "bahasa-indonesia", "language": "id"}
+{"instruction": "Apa arti 'selamat pagi' dalam Bahasa Melayu Riau?", "input": "", "output": "Selamat pagi, sama seperti Bahasa Indonesia.", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Jelaskan arti pepatah Melayu 'bagai aur dengan tebing'.", "input": "", "output": "Artinya saling membantu dan saling menguatkan.", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Sebutkan makanan khas Riau.", "input": "", "output": "Asam pedas, gulai ikan patin, dan bolu kemojo.", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Apa arti kata 'den' dalam Bahasa Melayu Riau?", "input": "", "output": "'Den' berarti 'saya' atau 'aku'.", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Jelaskan tradisi Pacu Jalur.", "input": "", "output": "Pacu Jalur adalah lomba perahu panjang tradisional di Kuantan Singingi, Riau.", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Apa arti pantun Melayu 'anak ikan dimakan ikan'?", "input": "", "output": "Lihat buku.", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Terjemahkan ke Bahasa Melayu Riau: 'Saya mau belajar di rumah.'", "input": "", "output": "'Den nak belajar di rumah.'", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Sebutkan alat musik tradisional Melayu Riau.", "input": "", "output": "Gambus, gendang, dan serunai.", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Apa itu zapin?", "input": "", "output": "Zapin adalah tarian tradisional Melayu.", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Jelaskan arti 'tak lapuk dek hujan, tak lekang dek panas'.", "input": "", "output": "Artinya sesuatu yang tetap teguh dan tidak berubah oleh zaman.", "category": "melayu-riau", "language": "melayu-riau"}
+{"instruction": "Jelaskan apa itu variabel dalam pemrograman.", "input": "", "output": "Variabel adalah tempat menyimpan data.", "category": "pemrograman", "language": "id"}
+{"instruction": "Tuliskan kode Python untuk mencetak 'Halo Dunia'.", "input": "", "output": "print('Halo Dunia')", "category": "pemrograman", "language": "id"}
+{"instruction": "Apa perbedaan list dan tuple di Python?", "input": "", "output": "List bisa diubah, tuple tidak bisa.", "category": "pemrograman", "language": "id"}
+{"instruction": "Jelaskan perulangan for dengan contoh Python.", "input": "", "output": "for i in range(3): print(i)", "category": "pemrograman", "language": "id"}
+{"instruction": "Apa itu fungsi dalam pemrograman?", "input": "", "output": "Fungsi adalah blok kode yang bisa dipanggil berkali-kali.", "category": "pemrograman", "language": "id"}
+{"instruction": "Jelaskan apa itu variabel dalam pemrograman.", "input": "", "output": "variabel itu wadah untuk menyimpan nilai.", "category": "pemrograman", "language": "id"}
+{"instruction": "Bagaimana cara mengecek tipe data di Python?", "input": "", "output": "Pakai type().", "category": "pemrograman", "language": "id"}
+{"instruction": "Apa itu bug dalam pemrograman?", "input": "", "output": "Bug adalah kesalahan dalam program.", "category": "pemrograman", "language": "id"}
+{"instruction": "Jelaskan if-else dengan contoh sederhana.", "input": "", "output": "if umur >= 17: print('dewasa') else: print('belum dewasa')", "category": "pemrograman", "language": "id"}
+{"instruction": "Apa kegunaan komentar dalam kode?", "input": "", "output": "Komentar menjelaskan kode agar mudah dibaca.", "category": "pemrograman", "language": "id"}
+{"instruction": "Kapan Indonesia memproklamasikan kemerdekaan?", "input": "", "output": "17 Agustus 1945.", "category": "sejarah", "language": "id"}
+{"instruction": "Siapa pendiri Kesultanan Siak Sri Indrapura?", "input": "", "output": "Raja Kecil, putra Sultan Mahmud Syah II dari Johor.", "category": "sejarah", "language": "id"}
+{"instruction": "Apa itu Sumpah Pemuda?", "input": "", "output": "Ikrar pemuda tahun 1928 tentang satu tanah air, satu bangsa, satu bahasa.", "category": "sejarah", "language": "id"}
+{"instruction": "Sebutkan ibu kota Provinsi Riau.", "input": "", "output": "Pekanbaru.", "category": "sejarah", "language": "id"}
+{"instruction": "Jelaskan peran Sungai Siak bagi Riau.", "input": "", "output": "Sungai Siak adalah jalur perdagangan dan transportasi utama Riau.", "category": "sejarah", "language": "id"}
+{"instruction": "Siapa pahlawan dari Riau yang dikenal sebagai pejuang kemerdekaan?", "input": "", "output": "Lihat buku.", "category": "sejarah", "language": "id"}
+{"instruction": "Apa itu Konferensi Asia-Afrika?", "input": "", "output": "Konferensi negara Asia dan Afrika tahun 1955 di Bandung.", "category": "sejarah", "language": "id"}
+{"instruction": "Jelaskan asal nama Pekanbaru.", "input": "", "output": "Pekanbaru berasal dari kata 'pekan' yang berarti pasar.", "category": "sejarah", "language": "id"}
+{"instruction": "Kapan Indonesia memproklamasikan kemerdekaan?", "input": "", "output": "17 agustus 1945.", "category": "sejarah", "language": "id"}
+{"instruction": "Sebutkan candi terbesar di Indonesia.", "input": "", "output": "Candi Borobudur di Magelang, Jawa Tengah.", "category": "sejarah", "language": "id"}

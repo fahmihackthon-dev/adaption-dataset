@@ -1,0 +1,52 @@
+{
+  "before": {
+    "n": 60,
+    "unique_instructions": 55,
+    "duplicate_rate": 0.083,
+    "avg_output_words": 6.9,
+    "min_output_words": 1,
+    "short_answers_lt10_words": 49,
+    "has_system_prompt_pct": 0.0,
+    "has_difficulty_pct": 0.0,
+    "topic_counts": {
+      "bahasa-indonesia": 10,
+      "ipa": 10,
+      "matematika": 10,
+      "melayu-riau": 10,
+      "pemrograman": 10,
+      "sejarah": 10
+    },
+    "min_topic_share_pct": 16.7,
+    "max_topic_share_pct": 16.7,
+    "languages": [
+      "id",
+      "melayu-riau"
+    ],
+    "avg_instruction_words": 5.7
+  },
+  "after": {
+    "n": 67,
+    "unique_instructions": 67,
+    "duplicate_rate": 0.0,
+    "avg_output_words": 19.9,
+    "min_output_words": 11,
+    "short_answers_lt10_words": 0,
+    "has_system_prompt_pct": 100.0,
+    "has_difficulty_pct": 100.0,
+    "topic_counts": {
+      "bahasa-indonesia": 11,
+      "ipa": 11,
+      "matematika": 11,
+      "melayu-riau": 12,
+      "pemrograman": 11,
+      "sejarah": 11
+    },
+    "min_topic_share_pct": 16.4,
+    "max_topic_share_pct": 17.9,
+    "languages": [
+      "id",
+      "melayu-riau"
+    ],
+    "avg_instruction_words": 6.3
+  }
+}
